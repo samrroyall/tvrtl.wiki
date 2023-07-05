@@ -17,7 +17,7 @@ y(0) = 0 \\
 \end{cases}
 $$
 
-At each time interval $t_n$, $\dot{x}$ and $\dot{y}$ are calculated and multiplied by some small $\Delta$. Brownian variables $a , b$ are generated from $\mathcal{N}(0,0.5)$. 
+At each time interval $t_n$, $\dot{x}$ and $\dot{y}$ are calculated and multiplied by some small $\Delta$. Brownian variables $a , b$ are generated from $\mathcal{N}(0,0.1)$. 
 
 We then update as such:
 
@@ -30,18 +30,21 @@ $$
 
 Programatically this will look like:
 ```
+import numpy as np
+from np import random
+
 \\initialize variables
-time = arrange(0,100,0.5)
+time = arrange(0,100,1)
 x = []
 y = []
 x[0] = 0
 y[0] = 0
 delta = 0.1
-alpha, beta, rho, tau = random(-1,1)
+alpha, beta, rho, tau = np.random.normal(0,1,4)
 
 \\increment with time
 for (t in time):
-    a, b = random(-0.5,0.5)
+    a, b = np.random.normal(0,0.1,2)
     x[n+1] = x[n] + delta * (alpha * x[n] + rho) + a
     y[n+1] = y[n] + delta * (beta * x[n] + tau) + b
 ```
