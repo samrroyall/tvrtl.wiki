@@ -1,4 +1,8 @@
-# Overall Game Flow
+# Design
+
+## High-Level
+
+### Overall Game Flow
 
 - Game will have two phases, the "buy" phase and simulation phase
 - During the buy phase, players will be able to buy snake(s) and cabbage(s).
@@ -8,7 +12,9 @@
 - The game phase will then commence, where the turtle randomly meanders, influenced by the cabbages and snakes placed in the grid.
 - The game ends when the turtle crosses a side of the polygonal arena, and the player on that side has to pay the rest of the room their ante.
 
-# Turtle Motion
+## Technical
+ 
+### Turtle Motion
 
 - The turtle's movement will be modeled by a chaotic dynamic system that incorporates brownian motion.
 - There will be a function that takes in the input of the coordinates of the snakes and cabbages.
@@ -58,4 +64,29 @@ for (t in time):
     a, b = np.random.normal(0,0.1,2)
     x[n+1] = x[n] + delta * (alpha * x[n] + rho) + a
     y[n+1] = y[n] + delta * (beta * x[n] + tau) + b
+```
+
+# Debugging
+
+## Setup
+
+### Mac/Ruby Issues
+
+When attempting to run the React Native app locally on a Mac, you may encounter a message like `Your Ruby version is a.b.c, but your Gemfile specified d.e.f`. If this is the case, follow the steps below.
+
+```bash
+brew update
+brew install ruby-build
+brew install rbenv
+
+rbenv install d.e.f
+rbenv global d.e.f
+```
+
+Next, run `echo $SHELL`. If the response is `/bin/zsh`, use the path `~/.zshrc` for `RC_PATH` below. If the response is `/bin/bash`, use the path `~/.bashrc` for `<RC_PATH>` below.
+
+```bash
+echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> RC_PATH
+echo 'eval "$(rbenv init -)"' >> RC_PATH
+source RC_PATH
 ```
