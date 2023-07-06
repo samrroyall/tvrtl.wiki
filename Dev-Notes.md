@@ -28,9 +28,8 @@ y(0) = 0 \\
 \end{cases}
 $$
 
-At each time interval $t_n$, $\dot{x}$ and $\dot{y}$ are calculated and multiplied by some small $\Delta$. Brownian variables $a , b$ are generated from $\mathcal{N}(0,0.1)$. 
-
-We then update as such:
+- At each time interval $t_n$, $\dot{x}$ and $\dot{y}$ are calculated and multiplied by some small $\Delta$. Brownian variables $a , b$ are generated from $\mathcal{N}(0,0.1)$.
+- We then update as such:
 
 $$
 \begin{cases}
@@ -39,23 +38,24 @@ y(t_{n+1})=y(t_n)+\Delta \dot{y}(t_n)
 \end{cases}
 $$
 
-Programatically this will look like:
-```python
-import numpy as np
-from np import random
+- Programatically this will look like:
 
-# initialize variables
-time = arrange(0,100,1)
-x = []
-y = []
-x[0] = 0
-y[0] = 0
-delta = 0.1
-alpha, beta, rho, tau = np.random.normal(0,1,4)
+    ```python
+    import numpy as np
+    from np import random
 
-# increment with time
-for (t in time):
-    a, b = np.random.normal(0,0.1,2)
-    x[n+1] = x[n] + delta * (alpha * x[n] + rho) + a
-    y[n+1] = y[n] + delta * (beta * x[n] + tau) + b
-```
+    # initialize variables
+    time = arrange(0,100,1)
+    x = []
+    y = []
+    x[0] = 0
+    y[0] = 0
+    delta = 0.1
+    alpha, beta, rho, tau = np.random.normal(0,1,4)
+
+    # increment with time
+    for (t in time):
+        a, b = np.random.normal(0,0.1,2)
+        x[n+1] = x[n] + delta * (alpha * x[n] + rho) + a
+        y[n+1] = y[n] + delta * (beta * x[n] + tau) + b
+    ```
