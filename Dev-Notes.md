@@ -38,7 +38,7 @@ y(t_{n+1})=y(t_n)+\Delta \dot{y}(t_n)
 \end{cases}
 $$
 
-- Programatically this will look like:
+Programatically this will look like:
 
 ```python
 import numpy as np
