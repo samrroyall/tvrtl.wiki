@@ -40,22 +40,22 @@ $$
 
 - Programatically this will look like:
 
-    ```python
-    import numpy as np
-    from np import random
+```python
+import numpy as np
+from np import random
 
-    # initialize variables
-    time = arrange(0,100,1)
-    x = []
-    y = []
-    x[0] = 0
-    y[0] = 0
-    delta = 0.1
-    alpha, beta, rho, tau = np.random.normal(0,1,4)
+# initialize variables
+time = arrange(0,100,1)
+x = []
+y = []
+x[0] = 0
+y[0] = 0
+delta = 0.1
+alpha, beta, rho, tau = np.random.normal(0,1,4)
 
-    # increment with time
-    for (t in time):
-        a, b = np.random.normal(0,0.1,2)
-        x[n+1] = x[n] + delta * (alpha * x[n] + rho) + a
-        y[n+1] = y[n] + delta * (beta * x[n] + tau) + b
-    ```
+# increment with time
+for (t in time):
+    a, b = np.random.normal(0,0.1,2)
+    x[n+1] = x[n] + delta * (alpha * x[n] + rho) + a
+    y[n+1] = y[n] + delta * (beta * x[n] + tau) + b
+```
