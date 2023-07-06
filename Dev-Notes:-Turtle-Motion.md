@@ -29,7 +29,7 @@ y(t_{n+1})=y(t_n)+\Delta \dot{y}(t_n)
 $$
 
 Programatically this will look like:
-```
+```python
 import numpy as np
 from np import random
 
