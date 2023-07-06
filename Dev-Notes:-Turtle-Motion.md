@@ -33,7 +33,7 @@ Programatically this will look like:
 import numpy as np
 from np import random
 
-\\initialize variables
+# initialize variables
 time = arrange(0,100,1)
 x = []
 y = []
@@ -42,7 +42,7 @@ y[0] = 0
 delta = 0.1
 alpha, beta, rho, tau = np.random.normal(0,1,4)
 
-\\increment with time
+# increment with time
 for (t in time):
     a, b = np.random.normal(0,0.1,2)
     x[n+1] = x[n] + delta * (alpha * x[n] + rho) + a
