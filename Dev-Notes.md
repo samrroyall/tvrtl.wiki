@@ -70,6 +70,28 @@ for (t in time):
 
 ## Setup
 
+### Git Commit Signing Issues
+
+To configure your Git client to sign commits by default for a local repository, in Git versions 2.0.0 and above, run `git config commit.gpgsign true`. To sign all commits by default in any local repository on your computer, run `git config --global commit.gpgsign true`.
+
+To store your GPG key passphrase so you don't have to enter it every time you sign a commit, we recommend using the following tools:
+- For Mac users, the [GPG Suite](https://gpgtools.org/) allows you to store your GPG key passphrase in the Mac OS Keychain.
+- For Windows users, the [Gpg4win](https://www.gpg4win.org/) integrates with other Windows tools.
+
+To tell Git about your GPG key, use the `gpg --list-secret-keys --keyid-format=long` command, and then from the list of keys, copy the long form version of the GPG key ID you would like to use. In the following, case we would use `3AA5C34371567BD2`.
+
+```bash
+$ gpg --list-secret-keys --keyid-format=long
+/Users/hubot/.gnupg/secring.gpg
+------------------------------------
+sec   4096R/3AA5C34371567BD2 2016-03-10 [expires: 2017-03-10]
+uid                          Hubot <hubot@example.com>
+ssb   4096R/4BB6D45482678BE3 2016-03-10
+
+```
+
+Once you have the GPG key ID, run `git config --global user.signingkey <GPG_KEY_ID>`
+
 ### Mac/Ruby Issues
 
 When attempting to run the React Native app locally on a Mac, you may encounter a message like `Your Ruby version is a.b.c, but your Gemfile specified d.e.f`. If this is the case, follow the steps below.
