@@ -66,6 +66,30 @@ for (t in time):
     y[n+1] = y[n] + delta * (beta * x[n] + tau) + b
 ```
 
+# Guides
+
+## GitHub
+
+### Issues & Pull Requests
+
+When a new change needs to be made to the repository, an Issue should be created. When creating an issue...
+1. Add a title and description
+2. Set the Assignee(s)
+3. Choose label(s)
+    a. feature - a feature to be added
+    b. bug - a bug to be be fixed
+    c. style - style enhancements to be made
+    d. refactor - code to be refactored
+    e. documentation - documentation to be added or changed
+    f. question - a general question
+4. Add the Issue to a milestone
+
+After the issue is created, and once it is time to address the issue in the code, create a branch from the issue in the 'Development' section of the issue. Ensure that you change the source of the branch to be the `development` branch.
+
+When making commits that address a certain issue, format the commit message like `#<ISSUE_NUMBER> :: <MESSAGE>`. For example, a commit that fixes the bug mentioned in Issue #4 should read, `#4 :: Fixes some bug`. (Note: all commits must be signed. See the **Debugging > Setup > Git Commit Signing Issues** section below if you have any issues.)
+
+Once all commits have been made, create a pull request from your issue branch into `development`. Someone in the repository will need to approve your pull request before it can be merged. All comments must be address prior to merging as well, and prior approvals will be removed automatically when subsequent commits are made addressing comments.
+
 # Debugging
 
 ## Setup
