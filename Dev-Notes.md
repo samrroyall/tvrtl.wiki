@@ -84,7 +84,7 @@ When a new change needs to be made to the repository, an Issue should be created
     f. question - a general question
 4. Add the Issue to a milestone
 
-After the issue is created, and once it is time to address the issue in the code, create a branch from the issue in the **Development** section of the issue. Ensure that you change the source of the branch to be the `development` branch.
+After the issue is created, and once it is time to address the issue in the code, create a branch from the issue in the **Development** section of the issue. Ensure that you change the source of the branch to be the `development` branch. If your issue is going to be addressed in an already existing branch, simply link the issue to that branch in the **Development** section of the issue.
 
 Once an issue is created, create a Trello card with the same title as the issue. Once this is done, go to the card page and under the **Power-Ups** section, use **GitHub > Attach Issue...** to attach your issue.
 
