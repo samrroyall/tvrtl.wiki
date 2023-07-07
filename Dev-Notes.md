@@ -84,11 +84,15 @@ When a new change needs to be made to the repository, an Issue should be created
     f. question - a general question
 4. Add the Issue to a milestone
 
-After the issue is created, and once it is time to address the issue in the code, create a branch from the issue in the 'Development' section of the issue. Ensure that you change the source of the branch to be the `development` branch.
+After the issue is created, and once it is time to address the issue in the code, create a branch from the issue in the **Development** section of the issue. Ensure that you change the source of the branch to be the `development` branch.
+
+Once an issue is created, create a Trello card with the same title as the issue. Once this is done, go to the card page and under the **Power-Ups** section, use **GitHub > Attach Issue...** to attach your issue.
 
 When making commits that address a certain issue, format the commit message like `#<ISSUE_NUMBER> :: <MESSAGE>`. For example, a commit that fixes the bug mentioned in Issue #4 should read, `#4 :: Fixes some bug`. (Note: all commits must be signed. See the **Debugging > Setup > Git Commit Signing Issues** section below if you have any issues.)
 
 Once all commits have been made, create a pull request from your issue branch into `development`. Someone in the repository will need to approve your pull request before it can be merged. All comments must be address prior to merging as well, and prior approvals will be removed automatically when subsequent commits are made addressing comments.
+
+Once this is done, use **GitHub > Attach Pull Request...** in the **Power-Ups** section of your Trello card to attach your pull request.
 
 # Debugging
 
