@@ -68,6 +68,12 @@ for (t in time):
 
 # Guides
 
+## React Native
+
+### Setup
+
+Follow the instructions [here](https://reactnative.dev/docs/next/environment-setup). If you have issues regarding Ruby on Mac, see the **Debugging > Mac/Ruby Issues** section below.
+
 ## GitHub
 
 ### Issues & Pull Requests
@@ -94,9 +100,7 @@ Once all commits have been made, create a pull request from your issue branch in
 
 Once this is done, use **GitHub > Attach Pull Request...** in the **Power-Ups** section of your Trello card to attach your pull request.
 
-# Setup
-
-## Debugging
+# Debugging
 
 ### Git Commit Signing Issues
 
