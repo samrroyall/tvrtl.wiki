@@ -94,9 +94,9 @@ Once all commits have been made, create a pull request from your issue branch in
 
 Once this is done, use **GitHub > Attach Pull Request...** in the **Power-Ups** section of your Trello card to attach your pull request.
 
-# Debugging
+# Setup
 
-## Setup
+## Debugging
 
 ### Git Commit Signing Issues
 
