@@ -66,6 +66,15 @@ for (t in time):
     y[n+1] = y[n] + delta * (beta * x[n] + tau) + b
 ```
 
+#### Normalization
+The above process outputs a set of coordinates $\{ (x_1,y_1), \dots, (x_{100},y_{100}) \}$. Ideally we would want to guarantee that the turtle's path touches the polygon. The easiest way to do this is by normalizing by a factor that assures that the max distance from the origin the turtle travels will touch or traverse the edge of the polygon. 
+
+Let $r$ be the radius of the circle inscribing the polygon. Clearly if $||(x_i,y_i)|| = r$ for some point $(x_i,y_i)$ then we have at least touched the polygon perimeter. 
+
+To guarantee this, after the points are generated, we can find the point $(x_k,y_k)$ such that $||(x_k,y_k)|| = \max_{i \in (1,100)}||(x_i,y_i)||$ (if there are multiple points, we can choose the first). Then, if we denote $||(x_k,y_k)|| = n$, then we can multiple every $(x_i,y_i)$ pairwise by a scaling factor of $\frac{r}{n}$.
+
+It is easy to show that $\max_{i \in (1,100)}||(x_i',y_i')|| = r$, where $(x_i',y_i')$ denote the scaled coordinates of $(x_i,y_i)$.
+
 # Guides
 
 ## React Native
